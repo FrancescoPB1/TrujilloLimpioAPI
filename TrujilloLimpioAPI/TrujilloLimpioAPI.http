@@ -1,0 +1,6 @@
+@TrujilloLimpioAPI_HostAddress = http://localhost:5279
+
+GET {{TrujilloLimpioAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
